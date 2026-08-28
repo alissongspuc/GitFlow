@@ -1,2 +1,3 @@
-Declaração de variáveis
-Leitura das entradas do programa
+Declaração de variáveis - Testes ok
+Leitura das entradas do programa - Testes ok
+Criação da função soma - Testes ok
